@@ -1,0 +1,17 @@
+[00:39:18.361] Tcp Connected => KRISH云³⁴⁴⁴²²
+[00:39:18.460] Tcp Connected => KRISH〤⁵⁴⁵⁵⁵³
+[00:39:18.536] Tcp Connected => KRISHxOP⁹¹⁵²
+[00:39:18.547] Tcp Connected => 卍KRISH³¹卐
+[00:39:27.131] [BR TIMER] Attempt 7739233d38bf: all 4 BR assignments received; 690-second end-confirmation fallback started.
+[00:39:27.692] [UDP [S3]] hello sent; waiting for server response
+[00:39:27.726] [UDP [S1]] hello sent; waiting for server response
+[00:39:27.778] [UDP [S2]] hello sent; waiting for server response
+[00:39:27.790] [UDP [M]] hello sent; waiting for server response
+[00:39:28.223] [UDP [S1]] startup packets sent; awaiting match state
+[00:39:28.284] [UDP [M]] startup packets sent; awaiting match state
+[00:39:28.327] [UDP [S3]] startup packets sent; awaiting match state
+[00:39:32.228] [UDP [S2]] startup packets sent; awaiting match state
+[00:39:57.729] [BR-WATCH] [S1] phase=thunder_sharma_sent layout_source=assignment elapsed=30.0s rx_idle=0.2s self_age=none started=1 state_seen=1 self_id=0 self_dead=0 knocked=0 squad_dead=0/4 squad_ended=0/4 rx=384 wrong_source=0 undecodable=336 bad_crc=0 end103=0 disconnect4=0 death107=0 self107=0 unmatched107=0 end_bad_crc=0 end_prestart=0 opaque4=0 opaque101=137 opaque103=0 opaque107=0 opaque139=0 opaque256=0 opaque393=0
+[00:39:57.827] [BR-WATCH] [S2] phase=thunder_sharma_sent layout_source=assignment elapsed=30.0s rx_idle=2.9s self_age=none started=1 state_seen=1 self_id=0 self_dead=0 knocked=0 squad_dead=0/4 squad_ended=0/4 rx=239 wrong_source=0 undecodable=212 bad_crc=0 end103=0 disconnect4=0 death107=0 self107=0 unmatched107=0 end_bad_crc=0 end_prestart=0 opaque4=0 opaque101=80 opaque103=0 opaque107=0 opaque139=0 opaque256=0 opaque393=0
+[00:39:57.926] [BR-WATCH] [M] phase=thunder_sharma_sent layout_source=assignment elapsed=30.1s rx_idle=0.4s self_age=none started=1 state_seen=1 self_id=0 self_dead=0 knocked=0 squad_dead=0/4 squad_ended=0/4 rx=381 wrong_source=0 undecodable=332 bad_crc=0 end103=0 disconnect4=0 death107=0 self107=0 unmatched107=0 end_bad_crc=0 end_prestart=0 opaque4=0 opaque101=128 opaque103=0 opaque107=0 opaque139=0 opaque256=0 opaque393=0
+[00:39:57.928] [BR-WATCH] [S3] phase=thunder_sharma_sent layout_source=assignment elapsed=30.2s rx_idle=2.0s self_age=none started=1 state_seen=1 self_id=0 self_dead=0 knocked=0 squad_dead=0/4 squad_ended=0/4 rx=374 wrong_source=0 undecodable=327 bad_crc=0 end103=0 disconnect4=0 death107=0 self107=0 unmatched107=0 end_bad_crc=0 end_prestart=0 opaque4=0 opaque101=138 opaque103=0 opaque107=0 opaque139=0 opaque256=0 opaque393=0

@@ -1,0 +1,62 @@
+[00:39:17.808] Tcp Connected => ◈KRISH⁸²⁸⁴²⁴
+[00:39:17.879] Tcp Connected => 卍KRISH卐³²⁴⁴²
+[00:39:17.987] Tcp Connected => 云KRISH云⁹⁷⁴³²
+[00:39:18.072] Tcp Connected => 龘KRISH龘³³⁴⁸³
+[00:39:27.127] [BR TIMER] Attempt 00f4b5371d4c: all 4 BR assignments received; 690-second end-confirmation fallback started.
+[00:39:27.527] [UDP [S1]] hello sent; waiting for server response
+[00:39:27.528] [UDP [S2]] hello sent; waiting for server response
+[00:39:27.604] [UDP [S3]] hello sent; waiting for server response
+[00:39:27.726] [UDP [M]] hello sent; waiting for server response
+[00:39:28.026] [UDP [S3]] startup packets sent; awaiting match state
+[00:39:28.035] [UDP [S1]] startup packets sent; awaiting match state
+[00:39:28.127] [UDP [S2]] startup packets sent; awaiting match state
+[00:39:28.264] [UDP [M]] startup packets sent; awaiting match state
+[00:42:19.835] Tcp Connected => 卍KRISH卐³²⁴⁴²
+[00:42:19.893] Tcp Connected => 云KRISH云⁹⁷⁴³²
+[00:42:20.002] Tcp Connected => ◈KRISH⁸²⁸⁴²⁴
+[00:42:20.101] Tcp Connected => 龘KRISH龘³³⁴⁸³
+[00:46:03.674] Tcp Connected => 云KRISH云⁹⁷⁴³²
+[00:46:03.797] Tcp Connected => ◈KRISH⁸²⁸⁴²⁴
+[00:46:03.889] Tcp Connected => 卍KRISH卐³²⁴⁴²
+[00:46:03.977] Tcp Connected => 龘KRISH龘³³⁴⁸³
+[00:46:12.384] [BR TIMER] Attempt 06d20007c4cc: all 4 BR assignments received; 690-second end-confirmation fallback started.
+[00:46:12.885] [UDP [S2]] hello sent; waiting for server response
+[00:46:12.971] [UDP [M]] hello sent; waiting for server response
+[00:46:13.220] [UDP [S1]] hello sent; waiting for server response
+[00:46:13.327] [UDP [S3]] hello sent; waiting for server response
+[00:46:13.378] [UDP [S2]] startup packets sent; awaiting match state
+[00:46:13.492] [UDP [M]] startup packets sent; awaiting match state
+[00:46:13.679] [UDP [S1]] startup packets sent; awaiting match state
+[00:46:13.877] [UDP [S3]] startup packets sent; awaiting match state
+[00:47:01.477] Tcp Connected => ◈KRISH⁸²⁸⁴²⁴
+[00:47:01.478] Tcp Connected => 卍KRISH卐³²⁴⁴²
+[00:47:01.593] Tcp Connected => 龘KRISH龘³³⁴⁸³
+[00:47:01.615] Tcp Connected => 云KRISH云⁹⁷⁴³²
+[00:47:48.221] Tcp Connected => 云KRISH云⁹⁷⁴³²
+[00:47:48.278] Tcp Connected => 卍KRISH卐³²⁴⁴²
+[00:47:48.380] Tcp Connected => 龘KRISH龘³³⁴⁸³
+[00:47:48.512] Tcp Connected => ◈KRISH⁸²⁸⁴²⁴
+[00:48:32.837] Tcp Connected => ◈KRISH⁸²⁸⁴²⁴
+[00:48:32.983] Tcp Connected => 龘KRISH龘³³⁴⁸³
+[00:48:32.993] Tcp Connected => 云KRISH云⁹⁷⁴³²
+[00:48:33.219] Tcp Connected => 卍KRISH卐³²⁴⁴²
+[00:49:17.748] Tcp Connected => 卍KRISH卐³²⁴⁴²
+[00:49:17.790] Tcp Connected => 龘KRISH龘³³⁴⁸³
+[00:49:17.844] Tcp Connected => ◈KRISH⁸²⁸⁴²⁴
+[00:49:17.933] Tcp Connected => 云KRISH云⁹⁷⁴³²
+[00:50:00.205] Tcp Connected => 卍KRISH卐³²⁴⁴²
+[00:50:00.226] Tcp Connected => ◈KRISH⁸²⁸⁴²⁴
+[00:50:00.360] Tcp Connected => 云KRISH云⁹⁷⁴³²
+[00:50:00.510] Tcp Connected => 龘KRISH龘³³⁴⁸³
+[00:50:13.070] Tcp Connected => 卍KRISH卐³²⁴⁴²
+[00:50:13.095] Tcp Connected => ◈KRISH⁸²⁸⁴²⁴
+[00:50:13.157] Tcp Connected => 龘KRISH龘³³⁴⁸³
+[00:50:13.323] Tcp Connected => 云KRISH云⁹⁷⁴³²
+[00:50:28.650] Tcp Connected => ◈KRISH⁸²⁸⁴²⁴
+[00:50:28.657] Tcp Connected => 云KRISH云⁹⁷⁴³²
+[00:50:28.786] Tcp Connected => 卍KRISH卐³²⁴⁴²
+[00:50:28.888] Tcp Connected => 龘KRISH龘³³⁴⁸³
+[00:51:04.961] Tcp Connected => ◈KRISH⁸²⁸⁴²⁴
+[00:51:05.102] Tcp Connected => 龘KRISH龘³³⁴⁸³
+[00:51:05.312] Tcp Connected => 卍KRISH卐³²⁴⁴²
+[00:51:05.322] Tcp Connected => 云KRISH云⁹⁷⁴³²

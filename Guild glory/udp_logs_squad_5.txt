@@ -1,0 +1,70 @@
+[00:39:16.714] Tcp Connected => KRISHxFF⁴²⁸²
+[00:39:16.761] Tcp Connected => KRISH〤³³²⁵²⁴
+[00:39:17.026] Tcp Connected => KRISH⁷⁸⁰⁰²³⁷
+[00:39:17.064] Tcp Connected => 卍KRISH⁷⁰卐
+[00:39:21.638] [BR TIMER] Attempt 63aba5b9199e: all 4 BR assignments received; 690-second end-confirmation fallback started.
+[00:39:22.096] [UDP [M]] hello sent; waiting for server response
+[00:39:22.164] [UDP [S1]] hello sent; waiting for server response
+[00:39:22.181] [UDP [S3]] hello sent; waiting for server response
+[00:39:22.332] [UDP [S2]] hello sent; waiting for server response
+[00:39:22.529] [UDP [M]] startup packets sent; awaiting match state
+[00:39:22.626] [UDP [S1]] startup packets sent; awaiting match state
+[00:39:22.681] [UDP [S3]] startup packets sent; awaiting match state
+[00:39:22.927] [UDP [S2]] startup packets sent; awaiting match state
+[00:39:52.128] [BR-WATCH] [M] phase=thunder_sharma_sent layout_source=assignment elapsed=30.0s rx_idle=0.3s self_age=none started=1 state_seen=1 self_id=0 self_dead=0 knocked=0 squad_dead=0/4 squad_ended=0/4 rx=687 wrong_source=0 undecodable=596 bad_crc=0 end103=0 disconnect4=0 death107=0 self107=0 unmatched107=0 end_bad_crc=0 end_prestart=0 opaque4=0 opaque101=259 opaque103=0 opaque107=0 opaque139=0 opaque256=0 opaque393=0
+[00:39:52.329] [BR-WATCH] [S3] phase=thunder_sharma_sent layout_source=assignment elapsed=30.1s rx_idle=1.1s self_age=none started=1 state_seen=1 self_id=0 self_dead=0 knocked=0 squad_dead=0/4 squad_ended=0/4 rx=652 wrong_source=0 undecodable=562 bad_crc=0 end103=0 disconnect4=0 death107=0 self107=0 unmatched107=0 end_bad_crc=0 end_prestart=0 opaque4=0 opaque101=219 opaque103=0 opaque107=0 opaque139=0 opaque256=0 opaque393=0
+[00:39:52.527] [BR-WATCH] [S1] phase=thunder_sharma_sent layout_source=assignment elapsed=30.4s rx_idle=0.8s self_age=none started=1 state_seen=1 self_id=0 self_dead=0 knocked=0 squad_dead=0/4 squad_ended=0/4 rx=672 wrong_source=0 undecodable=583 bad_crc=0 end103=0 disconnect4=0 death107=0 self107=0 unmatched107=0 end_bad_crc=0 end_prestart=0 opaque4=0 opaque101=233 opaque103=0 opaque107=0 opaque139=0 opaque256=0 opaque393=0
+[00:39:52.528] [BR-WATCH] [S2] phase=thunder_sharma_sent layout_source=assignment elapsed=30.2s rx_idle=0.9s self_age=none started=1 state_seen=1 self_id=0 self_dead=0 knocked=0 squad_dead=0/4 squad_ended=0/4 rx=612 wrong_source=0 undecodable=532 bad_crc=0 end103=0 disconnect4=0 death107=0 self107=0 unmatched107=0 end_bad_crc=0 end_prestart=0 opaque4=0 opaque101=229 opaque103=0 opaque107=0 opaque139=0 opaque256=0 opaque393=0
+[00:42:21.076] Tcp Connected => 卍KRISH⁷⁰卐
+[00:42:21.200] Tcp Connected => KRISH〤³³²⁵²⁴
+[00:42:21.201] Tcp Connected => KRISHxFF⁴²⁸²
+[00:42:21.292] Tcp Connected => KRISH⁷⁸⁰⁰²³⁷
+[00:45:23.885] Tcp Connected => ◈KRISH◈⁸⁴⁵⁴⁴
+[00:45:23.907] Tcp Connected => 丸KRISH⁴²³⁴³⁸
+[00:45:23.926] Tcp Connected => KRISH〤³³⁴²²³
+[00:45:24.215] Tcp Connected => KRISH⛧⁷⁶²²⁰⁵
+[00:45:32.082] [BR TIMER] Attempt 2b1899e25235: all 4 BR assignments received; 690-second end-confirmation fallback started.
+[00:45:32.459] [UDP [M]] hello sent; waiting for server response
+[00:45:32.492] [UDP [S2]] hello sent; waiting for server response
+[00:45:32.505] [UDP [S3]] hello sent; waiting for server response
+[00:45:32.763] [UDP [S1]] hello sent; waiting for server response
+[00:45:32.978] [UDP [S2]] startup packets sent; awaiting match state
+[00:45:32.999] [UDP [M]] startup packets sent; awaiting match state
+[00:45:33.078] [UDP [S3]] startup packets sent; awaiting match state
+[00:45:33.279] [UDP [S1]] startup packets sent; awaiting match state
+[00:46:02.479] [BR-WATCH] [M] phase=thunder_sharma_sent layout_source=assignment elapsed=30.0s rx_idle=1.4s self_age=none started=1 state_seen=1 self_id=0 self_dead=0 knocked=0 squad_dead=0/4 squad_ended=0/4 rx=584 wrong_source=0 undecodable=497 bad_crc=0 end103=0 disconnect4=0 death107=0 self107=0 unmatched107=0 end_bad_crc=0 end_prestart=0 opaque4=0 opaque101=175 opaque103=0 opaque107=0 opaque139=0 opaque256=0 opaque393=0
+[00:46:02.580] [BR-WATCH] [S3] phase=thunder_sharma_sent layout_source=assignment elapsed=30.1s rx_idle=0.8s self_age=none started=1 state_seen=1 self_id=0 self_dead=0 knocked=0 squad_dead=0/4 squad_ended=0/4 rx=636 wrong_source=0 undecodable=535 bad_crc=0 end103=0 disconnect4=0 death107=0 self107=0 unmatched107=0 end_bad_crc=0 end_prestart=0 opaque4=0 opaque101=229 opaque103=0 opaque107=0 opaque139=0 opaque256=0 opaque393=0
+[00:46:02.779] [BR-WATCH] [S1] phase=thunder_sharma_sent layout_source=assignment elapsed=30.0s rx_idle=0.3s self_age=none started=1 state_seen=1 self_id=0 self_dead=0 knocked=0 squad_dead=0/4 squad_ended=0/4 rx=563 wrong_source=0 undecodable=477 bad_crc=0 end103=0 disconnect4=0 death107=0 self107=0 unmatched107=0 end_bad_crc=0 end_prestart=0 opaque4=0 opaque101=164 opaque103=0 opaque107=0 opaque139=0 opaque256=0 opaque393=0
+[00:46:02.780] [BR-WATCH] [S2] phase=thunder_sharma_sent layout_source=assignment elapsed=30.3s rx_idle=0.3s self_age=none started=1 state_seen=1 self_id=0 self_dead=0 knocked=0 squad_dead=0/4 squad_ended=0/4 rx=711 wrong_source=0 undecodable=606 bad_crc=0 end103=0 disconnect4=0 death107=0 self107=0 unmatched107=0 end_bad_crc=0 end_prestart=0 opaque4=0 opaque101=227 opaque103=0 opaque107=0 opaque139=0 opaque256=0 opaque393=0
+[MOVE STATE] [S1]: waiting position/assignment gate 69999ms
+[00:46:32.479] [BR-WATCH] [M] phase=thunder_sharma_sent layout_source=assignment elapsed=60.0s rx_idle=2.0s self_age=none started=1 state_seen=1 self_id=0 self_dead=0 knocked=0 squad_dead=0/4 squad_ended=0/4 rx=1225 wrong_source=0 undecodable=1043 bad_crc=0 end103=0 disconnect4=0 death107=0 self107=0 unmatched107=0 end_bad_crc=0 end_prestart=0 opaque4=0 opaque101=302 opaque103=0 opaque107=0 opaque139=0 opaque256=0 opaque393=0
+[00:46:32.780] [BR-WATCH] [S1] phase=thunder_sharma_sent layout_source=assignment elapsed=60.0s rx_idle=0.4s self_age=0.4s started=1 state_seen=1 self_id=1 self_dead=0 knocked=0 squad_dead=0/4 squad_ended=0/4 rx=1202 wrong_source=0 undecodable=1027 bad_crc=0 end103=0 disconnect4=0 death107=0 self107=0 unmatched107=0 end_bad_crc=0 end_prestart=0 opaque4=0 opaque101=256 opaque103=0 opaque107=0 opaque139=0 opaque256=0 opaque393=0
+[00:46:32.780] [BR-WATCH] [S3] phase=thunder_sharma_sent layout_source=assignment elapsed=60.3s rx_idle=1.4s self_age=none started=1 state_seen=1 self_id=0 self_dead=0 knocked=0 squad_dead=0/4 squad_ended=0/4 rx=1307 wrong_source=0 undecodable=1098 bad_crc=0 end103=0 disconnect4=0 death107=0 self107=0 unmatched107=0 end_bad_crc=0 end_prestart=0 opaque4=0 opaque101=334 opaque103=0 opaque107=0 opaque139=0 opaque256=0 opaque393=0
+[00:46:32.781] [BR-WATCH] [S2] phase=thunder_sharma_sent layout_source=assignment elapsed=60.3s rx_idle=0.3s self_age=none started=1 state_seen=1 self_id=0 self_dead=0 knocked=0 squad_dead=0/4 squad_ended=0/4 rx=1420 wrong_source=0 undecodable=1182 bad_crc=0 end103=0 disconnect4=0 death107=0 self107=0 unmatched107=0 end_bad_crc=0 end_prestart=0 opaque4=0 opaque101=336 opaque103=0 opaque107=0 opaque139=0 opaque256=0 opaque393=0
+[MOVE STATE] [S3]: waiting position/assignment gate 70000ms
+[MOVE STATE] [S2]: waiting position/assignment gate 70000ms
+[MOVE STATE] [M]: waiting position/assignment gate 70000ms
+[00:47:21.778] Tcp Connected => ◈KRISH◈⁸⁴⁵⁴⁴
+[00:47:21.918] Tcp Connected => KRISH〤³³⁴²²³
+[00:47:21.928] Tcp Connected => KRISH⛧⁷⁶²²⁰⁵
+[00:47:22.040] Tcp Connected => 丸KRISH⁴²³⁴³⁸
+[00:48:04.403] Tcp Connected => 丸KRISH⁴²³⁴³⁸
+[00:48:04.478] Tcp Connected => KRISH⛧⁷⁶²²⁰⁵
+[00:48:04.692] Tcp Connected => KRISH〤³³⁴²²³
+[00:48:04.778] Tcp Connected => ◈KRISH◈⁸⁴⁵⁴⁴
+[00:48:46.143] Tcp Connected => 丸KRISH⁴²³⁴³⁸
+[00:48:46.205] Tcp Connected => KRISH⛧⁷⁶²²⁰⁵
+[00:48:46.320] Tcp Connected => KRISH〤³³⁴²²³
+[00:48:46.436] Tcp Connected => ◈KRISH◈⁸⁴⁵⁴⁴
+[00:49:26.874] Tcp Connected => 丸KRISH⁴²³⁴³⁸
+[00:49:27.034] Tcp Connected => KRISH⛧⁷⁶²²⁰⁵
+[00:49:27.074] Tcp Connected => KRISH〤³³⁴²²³
+[00:49:27.205] Tcp Connected => ◈KRISH◈⁸⁴⁵⁴⁴
+[00:50:04.928] Tcp Connected => ◈KRISH◈⁸⁴⁵⁴⁴
+[00:50:04.966] Tcp Connected => KRISH〤³³⁴²²³
+[00:50:04.977] Tcp Connected => KRISH⛧⁷⁶²²⁰⁵
+[00:50:05.063] Tcp Connected => 丸KRISH⁴²³⁴³⁸
+[00:50:44.350] Tcp Connected => KRISH〤³³⁴²²³
+[00:50:44.418] Tcp Connected => KRISH⛧⁷⁶²²⁰⁵
+[00:50:44.453] Tcp Connected => ◈KRISH◈⁸⁴⁵⁴⁴
+[00:50:44.496] Tcp Connected => 丸KRISH⁴²³⁴³⁸
